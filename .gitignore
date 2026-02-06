@@ -1,0 +1,26 @@
+#python
+__pycache__/
+*.pyc 
+*.pyo 
+*.pyd
+.log
+
+#virtual environment
+venv/
+env/
+.venv/
+
+#Os files
+.DS_Store
+Thumbs.db
+
+#IDE
+.vscode/
+.idea/
+
+#Data
+data/raw/
+src/clean_resumes.py
+
+#Model cache
+.cache/

@@ -1,0 +1,8 @@
+We are looking for a Machine Learning Engineer with strong experience
+in Python and data science. The candidate should have hands-on experience
+with machine learning algorithms, natural language processing, and deep
+learning techniques.
+
+Required skills include Python, scikit-learn, pandas, NumPy, NLP,
+transformer models such as BERT, and model evaluation techniques.
+Experience with building ML pipelines and deploying models is a plus.

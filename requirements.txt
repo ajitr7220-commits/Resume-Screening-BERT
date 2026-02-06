@@ -1,0 +1,11 @@
+sentence-transformers
+scikit-learn
+fastapi
+uvicorn
+python-multipart
+numpy
+pandas
+torch
+beautifulsoup4
+lxml
+tqdm
